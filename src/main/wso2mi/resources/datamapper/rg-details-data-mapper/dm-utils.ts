@@ -241,4 +241,3 @@ export function match(str: string, regex: RegExp): boolean {
 export function getPropertyValue(propertyScope: string, propertyName: string): any {
     return DM_PROPERTIES?.[propertyScope.toUpperCase()]?.[propertyName];
 }
-
